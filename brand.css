@@ -146,6 +146,29 @@ p { color: var(--text-mid); }
   letter-spacing: 0.02em;
 }
 
+/* ── SLEEP SOS OFFER ── */
+.sleep-sos-banner { background: var(--teal-dark); color: var(--white); }
+.sleep-sos-banner-inner {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: var(--sp6); padding-top: var(--sp5); padding-bottom: var(--sp5);
+}
+.sleep-sos-banner-copy { min-width: 0; }
+.sleep-sos-banner-title { display: block; font-size: 1.125rem; line-height: 1.4; }
+.sleep-sos-banner-price { color: #F5D8C6; white-space: nowrap; }
+.sleep-sos-banner p { color: var(--white); font-size: 1rem; line-height: 1.5; margin-top: 4px; }
+.sleep-sos-banner-link {
+  display: inline-flex; align-items: center; justify-content: center;
+  flex-shrink: 0; min-height: 44px; padding: 10px 22px;
+  border: 2px solid var(--white); border-radius: var(--rpill);
+  background: var(--white); color: var(--teal-dark); font-size: 1rem; font-weight: 700;
+}
+.sleep-sos-banner-link:hover { background: var(--teal-light); border-color: var(--teal-light); }
+.sleep-sos-banner-link:focus-visible { outline: 3px solid #F5D8C6; outline-offset: 4px; }
+@media (max-width: 640px) {
+  .sleep-sos-banner-inner { flex-direction: column; align-items: stretch; gap: var(--sp3); }
+  .sleep-sos-banner-link { align-self: flex-start; }
+}
+
 /* ── BUTTONS ── */
 .btn {
   display: inline-flex; align-items: center; justify-content: center;
